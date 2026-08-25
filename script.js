@@ -1,4 +1,10 @@
 document.addEventListener('DOMContentLoaded', () => {
+  // === 0. Inject Holy Father Intention ===
+  const intentionEl = document.getElementById('holy-father-intention');
+  if (intentionEl && typeof HOLY_FATHER_INTENTION !== 'undefined') {
+    intentionEl.textContent = HOLY_FATHER_INTENTION;
+  }
+
   // === 1. DOM References ===
   const fab = document.getElementById('menu-fab');
   const modal = document.getElementById('nav-modal');

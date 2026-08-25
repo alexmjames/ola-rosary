@@ -1,8 +1,9 @@
-const CACHE_NAME = 'ola-rosary-cache-v3';
+const CACHE_NAME = 'ola-rosary-cache-v4';
 const urlsToCache = [
   './',
   './index.html',
   './styles.css',
+  './intentions.js',
   './meditations.js',
   './script.js',
   './manifest.json',
