@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ola-rosary-cache-v2';
+const CACHE_NAME = 'ola-rosary-cache-v3';
 const urlsToCache = [
   './',
   './index.html',
@@ -6,6 +6,7 @@ const urlsToCache = [
   './meditations.js',
   './script.js',
   './manifest.json',
+  './app-icon.jpg',
   'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap'
 ];
 
